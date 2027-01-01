@@ -1,0 +1,17 @@
+# Ignore local machine, Gradle build, IDE, and signing files
+*.iml
+.gradle/
+.idea/
+local.properties
+gradle.properties
+keystore.properties
+*.jks
+*.keystore
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+.DS_Store

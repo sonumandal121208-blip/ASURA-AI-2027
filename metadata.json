@@ -1,0 +1,6 @@
+{
+  "name": "ASURA AI",
+  "description": "Privacy-first futuristic AI safety workspace with multilingual live Gemini chat, local image metadata & demo OCR, voice/video tools, link safety checker, content moderation, and protected admin dashboard.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

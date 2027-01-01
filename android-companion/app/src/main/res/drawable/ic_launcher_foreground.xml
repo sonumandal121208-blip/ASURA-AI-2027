@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer orbital ring kept inside adaptive safe zone -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,24A30,30 0 1,0 54,84A30,30 0 1,0 54,24"
+        android:strokeWidth="3.6"
+        android:strokeColor="#00D4FF" />
+    <!-- Stylized geometric A emblem -->
+    <path
+        android:fillColor="#A855F7"
+        android:pathData="M54,32L70,74L61.5,74L58,64L50,64L46.5,74L38,74Z M54,45.5L51.3,57L56.7,57Z" />
+</vector>

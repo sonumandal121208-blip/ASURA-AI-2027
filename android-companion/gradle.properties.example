@@ -1,0 +1,5 @@
+# Copy this file to gradle.properties (do not commit secrets).
+# Set your deployed HTTPS ASURA origin (never use http:// and never include API keys or PINs):
+ASURA_BASE_URL=https://ais-pre-5wbiijjvovwxvxr3676eph-1044368977536.asia-east1.run.app
+android.useAndroidX=true
+kotlin.code.style=official

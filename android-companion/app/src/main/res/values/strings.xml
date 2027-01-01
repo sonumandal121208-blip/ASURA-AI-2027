@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ASURA</string>
+    <string name="asura_accessibility_desc">Optional ASURA assistant helper. Runs only for transparent, user-approved navigation commands. Never reads passwords or bypasses Android security.</string>
+</resources>
